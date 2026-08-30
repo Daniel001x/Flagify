@@ -1,0 +1,29 @@
+{
+  "name": "flagify",
+  "version": "1.0.0",
+  "description": "A modern multi-tenant feature flag management platform for controlled feature rollouts, A/B testing, and release management.",
+  "homepage": "https://github.com/Daniel001x/Flagify#readme",
+  "bugs": {
+    "url": "https://github.com/Daniel001x/Flagify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daniel001x/Flagify.git"
+  },
+  "license": "ISC",
+  "author": "enginron",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express.js": "^1.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.6.0",
+    "mongoose": "^9.7.4"
+  }
+}
